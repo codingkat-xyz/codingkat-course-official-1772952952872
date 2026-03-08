@@ -1,0 +1,215 @@
+{
+  "version": "3.1",
+  "lecture": {
+    "id": "official-1772952952872",
+    "title": "Python Basic Course",
+    "description": "이 과정은 중급 개발자를 위한 Python 기본 개념을 다룹니다.",
+    "author": "",
+    "language": "ko",
+    "tags": [],
+    "duration": 60,
+    "repoUrl": "",
+    "created": 1772952963133,
+    "updated": 1772952963133
+  },
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "order": 1,
+      "title": "Introduction",
+      "duration": 60,
+      "content_markdown": "",
+      "timeline": {
+        "tracks": [
+          {
+            "id": "audio",
+            "type": "audio",
+            "name": "Audio",
+            "clips": [
+              {
+                "id": "audio-1-1",
+                "type": "audio",
+                "start": 0,
+                "duration": 2.592,
+                "url": "/api/studio/audio/official-1772952952872/audio-1-1.mp3",
+                "transcript": "Python 소개 및 역사",
+                "audio_src": "/api/studio/audio/official-1772952952872/audio-1-1.mp3",
+                "payload": {
+                  "src": "/api/studio/audio/official-1772952952872/audio-1-1.mp3",
+                  "audio_src": "/api/studio/audio/official-1772952952872/audio-1-1.mp3"
+                }
+              },
+              {
+                "id": "audio-1-2",
+                "type": "audio",
+                "start": 20,
+                "duration": 3.204,
+                "url": "/api/studio/audio/official-1772952952872/audio-1-2.mp3",
+                "transcript": "Python 설치 및 환경 설정",
+                "audio_src": "/api/studio/audio/official-1772952952872/audio-1-2.mp3",
+                "payload": {
+                  "src": "/api/studio/audio/official-1772952952872/audio-1-2.mp3",
+                  "audio_src": "/api/studio/audio/official-1772952952872/audio-1-2.mp3"
+                }
+              },
+              {
+                "id": "audio-1-3",
+                "type": "audio",
+                "start": 40,
+                "duration": 2.592,
+                "url": "/api/studio/audio/official-1772952952872/audio-1-3.mp3",
+                "transcript": "기본 문법 및 구조",
+                "audio_src": "/api/studio/audio/official-1772952952872/audio-1-3.mp3",
+                "payload": {
+                  "src": "/api/studio/audio/official-1772952952872/audio-1-3.mp3",
+                  "audio_src": "/api/studio/audio/official-1772952952872/audio-1-3.mp3"
+                }
+              }
+            ]
+          },
+          {
+            "id": "code",
+            "type": "code",
+            "name": "Code",
+            "clips": []
+          },
+          {
+            "id": "source",
+            "type": "source",
+            "name": "Source",
+            "clips": [
+              {
+                "id": "source-1-1",
+                "type": "source",
+                "start": 0,
+                "duration": 20,
+                "content": "# Python의 역사에 대한 설명\nprint('Python은 1991년에 만들어졌습니다.')",
+                "audio_src": null,
+                "track_type": "source",
+                "language": "javascript",
+                "payload": {
+                  "language": "javascript"
+                }
+              },
+              {
+                "id": "source-1-2",
+                "type": "source",
+                "start": 20,
+                "duration": 20,
+                "content": "# Python 설치 및 환경 설정 안내\nimport os\nprint(os.getcwd())",
+                "audio_src": null,
+                "track_type": "source",
+                "language": "javascript",
+                "payload": {
+                  "language": "javascript"
+                }
+              },
+              {
+                "id": "source-1-3",
+                "type": "source",
+                "start": 40,
+                "duration": 20,
+                "content": "# Python 기본 문법 예시\nx = 10\ny = 20\nprint(x + y)",
+                "audio_src": null,
+                "track_type": "source",
+                "language": "javascript",
+                "payload": {
+                  "language": "javascript"
+                }
+              }
+            ]
+          },
+          {
+            "id": "effect",
+            "type": "effect",
+            "name": "Effects",
+            "clips": [
+              {
+                "id": "effect-1-1",
+                "type": "effect",
+                "start": 0,
+                "duration": 20,
+                "content": "highlight",
+                "audio_src": null,
+                "track_type": "effect"
+              },
+              {
+                "id": "effect-1-2",
+                "type": "effect",
+                "start": 20,
+                "duration": 20,
+                "content": "underline",
+                "audio_src": null,
+                "track_type": "effect"
+              },
+              {
+                "id": "effect-1-3",
+                "type": "effect",
+                "start": 40,
+                "duration": 20,
+                "content": "circle",
+                "audio_src": null,
+                "track_type": "effect"
+              }
+            ]
+          }
+        ],
+        "markers": []
+      }
+    }
+  ],
+  "resources": {
+    "content": [
+      {
+        "id": "chapter-1",
+        "path": "content/chapter-1.md",
+        "type": "markdown",
+        "size": 45
+      }
+    ],
+    "audio": [
+      {
+        "id": "audio-1-1",
+        "path": "audio/chapter-1.mp3",
+        "duration": 2.592,
+        "url": "",
+        "transcript": "Python 소개 및 역사"
+      },
+      {
+        "id": "audio-1-2",
+        "path": "audio/chapter-1.mp3",
+        "duration": 3.204,
+        "url": "",
+        "transcript": "Python 설치 및 환경 설정"
+      },
+      {
+        "id": "audio-1-3",
+        "path": "audio/chapter-1.mp3",
+        "duration": 2.592,
+        "url": "",
+        "transcript": "기본 문법 및 구조"
+      }
+    ],
+    "code": [],
+    "source": []
+  },
+  "config": {
+    "playback": {
+      "autoPlay": false,
+      "loop": false,
+      "speed": 1
+    },
+    "interaction": {
+      "enabled": true,
+      "pauseOnFocus": true,
+      "autoResume": true
+    },
+    "ui": {
+      "showTimeline": true,
+      "showChapterList": true,
+      "showTranscript": true,
+      "theme": "auto"
+    },
+    "projectType": "vanilla"
+  }
+}
